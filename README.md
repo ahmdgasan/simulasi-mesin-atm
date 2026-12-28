@@ -2,7 +2,7 @@
 
 Tugas proyek mata kuliah Berpikir Komputasional dan Pengenalan Pemrograman.
 
-Kelompok 15: Rafi dan Ghassan
+Kelompok 15: Rafi Alifiansyah dan Ahmad Ghassan
 
 Program ini meniru mesin ATM sederhana di terminal. Ditulis dengan bahasa Go dan hanya memakai library `fmt`.
 
